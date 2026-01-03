@@ -5,9 +5,9 @@ import config
 from .is_valid_filepath import is_valid_filepath
 
 
-def get_file_content(working_dir, file_path):
+def get_file_content(working_directory: str, file_path: str) -> str:
     try:
-        abs_working_dir = os.path.abspath(working_dir)
+        abs_working_dir = os.path.abspath(working_directory)
         if not is_valid_filepath(abs_working_dir, file_path):
             return f'Error: Cannot read "{file_path}" as it is outside the permitted working directory'
         final_filepath = os.path.join(abs_working_dir, file_path)

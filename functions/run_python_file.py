@@ -5,7 +5,7 @@ from typing import Any, List
 from .is_valid_filepath import is_valid_filepath
 
 
-def run_python_file(working_directory: str, file_path: str, args: List[Any] = []):
+def run_python_file(working_directory: str, file_path: str, args: List[str] = []):
     try:
         if not is_valid_filepath(working_directory, file_path):
             return f'Error: Cannot execute "{file_path}" as it is outside the permitted working directory'
