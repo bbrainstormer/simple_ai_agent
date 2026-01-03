@@ -12,3 +12,6 @@ wheels/
 # Environment variables used for API keys
 .env
 calculator
+
+# Test files
+/test*.py
