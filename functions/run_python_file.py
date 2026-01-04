@@ -1,6 +1,6 @@
 import os
 import subprocess
-from typing import Any, List
+from typing import List
 
 from .is_valid_filepath import is_valid_filepath
 
